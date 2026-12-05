@@ -18,7 +18,7 @@ Passionate about crafting performant, scalable, and user-friendly applications.
 - 🎯 Focus on **Frontend Development and Android Development**
 - 🌱 Currently learning **Android Development with Kotlin & Jetpack Compose**
 - 💡 Interested in **UI/UX**, **Web Performance**, and **Software Architecture**
-- 📫 Reach me: **aufa.fadholi@gmail.com**
+- 📫 Reach me: **aufa.fadholi13@gmail.com**
 - 🌐 Portfolio: **https://aufadholi.vercel.app/**
 
 ---
