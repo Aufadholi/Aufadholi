@@ -52,14 +52,4 @@ Passionate about crafting performant, scalable, and user-friendly applications.
 
 ---
 
-## 📌 Featured Projects
-
-| Project | Description | Tech | Status |
-|---------|-------------|------|--------|
-| Notification Listener | Smart notification filtering for important contacts | Kotlin, Jetpack Compose | Ongoing |
-| E-SaveGem | Saving mobile app for income and expense money | Kotlin, Jetpack Compose | Pending |
-| Image Processing Web | Queue-based image processing application | React, Express, BullMQ | Finished |
-| ERP System | Role-Based Access Control implementation | Laravel | Finished |
-
----
 
